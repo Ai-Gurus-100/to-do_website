@@ -2,8 +2,8 @@
 
 Listo is a to-do list app with user accounts. You sign up, create lists, add items, and tick them off. Everything is stored on the server, so your lists show up on any device you log in from.
 
-- **Live app:** `https://<your-app>.onrender.com` _(fill in after deploying)_
-- **Test account:** `demo@example.com` / `demo-password-123` _(change it for the live site, see [Test account](#test-account))_
+- **Live app:** `https://listo-3yfd.onrender.com`
+- **Test account:** `tsatsubanini@gmail.com` / `9Law5yMSAeFC6jm`
 
 ## What was built
 
