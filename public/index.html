@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Listo — simple to-do lists that follow you everywhere." />
+    <meta name="theme-color" content="#4f46e5" />
+    <title>Listo — To-do lists</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/theme.js"></script>
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#app">Skip to content</a>
+    <div id="app" tabindex="-1">
+      <div class="boot" role="status">Loading…</div>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <dialog id="confirm" aria-labelledby="confirm-title" aria-describedby="confirm-message">
+      <form method="dialog">
+        <h2 id="confirm-title">Are you sure?</h2>
+        <p id="confirm-message"></p>
+        <div class="dialog-actions">
+          <button class="btn" value="cancel">Cancel</button>
+          <button class="btn btn-danger" value="confirm" id="confirm-ok">Delete</button>
+        </div>
+      </form>
+    </dialog>
+
+    <noscript>Listo needs JavaScript enabled to work.</noscript>
+  </body>
+</html>
